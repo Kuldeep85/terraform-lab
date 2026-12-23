@@ -20,7 +20,7 @@ variable "environment" {
 }
 
 resource "local_file" "info" {
-  filename = "${path.module}/info-${var.environment}.txt"
+        filename = "${path.module}/info-${var.environment}.txt"
   content  = "owner=${var.owner} env=${var.environment}"
 }
 
